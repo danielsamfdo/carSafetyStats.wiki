@@ -1,4 +1,4 @@
-Exp 1:
+Exp 2:
 
 eps_cnt=200, order=2, alpha=0.05, gamma=1, epsilon=0.01
 
