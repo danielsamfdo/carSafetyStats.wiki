@@ -5,7 +5,7 @@ In Class sampler
 def random_sample(self):
   self.ped_x = 75
 ```
-In the env, next step function:
+In the env carbraker.py, next step function:
 ```
 elif(action == 2 and self.state_tuple.ped_x > 0):
   self.reward = 10
@@ -14,6 +14,11 @@ elif(action == 2 and self.state_tuple.ped_x > 0):
 
 if(self.time == 40):
   self.terminated = True
+```
+In the env carbrake.py in the reset state,
+comment the following
+```
+assert self.ped_x != 75
 ```
 
 Inside Fourier.py and normalize:
@@ -54,7 +59,7 @@ pos = (pos)/(125.0)
 vel = (vel)/30
 ```
 
-Inside Car Breaker Env and in next step function:
+Inside Car Braker Env and in next step function:
 ```
   elif(action == 2 and self.state_tuple.ped_x > 0):
       self.reward = 100
@@ -65,5 +70,30 @@ if(self.time == 200):
       self.terminated = True
 
 ```
+In the env carbrake.py in the reset state,
+comment the following
+```
+assert self.ped_x != 75
+```
 
+In Class sampler
 
+```
+def random_sample(self):
+  self.ped_x = 75
+```
+
+Exp 3:
+
+In Class Sampler,
+
+```
+def random_sample(self):
+        self.ped_x = np.random.uniform(self.ped_posx_low,self.ped_posx_high,1)[0]
+```
+
+In the env carbrake.py in the reset state,
+uncomment the following
+```
+assert self.ped_x != 75
+```
