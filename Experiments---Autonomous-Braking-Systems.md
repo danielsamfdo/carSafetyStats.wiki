@@ -1,3 +1,32 @@
+Exp 1:
+In Class sampler
+
+```
+def random_sample(self):
+  self.ped_x = 75
+```
+In the env, next step function:
+```
+elif(action == 2 and self.state_tuple.ped_x > 0):
+  self.reward = 10
+  # self.state_tuple = self.state_tuple._replace(ped_x = -1)
+  # self.state_tuple = self.state_tuple._replace(ped_y = -1)
+
+if(self.time == 40):
+  self.terminated = True
+```
+
+Inside Fourier.py and normalize:
+
+```
+if(pos>125):
+  pos = 125
+ped_pos = (ped_pos + 1)/76.0
+pos = (pos)/(125.0)
+vel = (vel)/30
+```
+
+
 Exp 2:
 
 Trials : 10
@@ -16,17 +45,15 @@ if(pos>125):
   pos = 125
 ped_pos = (ped_pos + 1)/76.0
 pos = (pos)/(125.0)
-vel = (vel)/70
+vel = (vel)/30
 ```
 
 Inside Car Breaker Env and in next step function:
 ```
   elif(action == 2 and self.state_tuple.ped_x > 0):
       self.reward = 100
-      # self.state_tuple = self.state_tuple._replace(ped_x = -1)
-      # self.state_tuple = self.state_tuple._replace(ped_y = -1)
+      self.state_tuple = self.state_tuple._replace(ped_x = -1)
+      self.state_tuple = self.state_tuple._replace(ped_y = -1)
 ```
 
 
-Get Graph, Get one video - eps 1, eps 200
-Put it in a folder.
