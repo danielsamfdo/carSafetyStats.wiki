@@ -1,5 +1,7 @@
 Exp 2:
+
 QL Parameters : eps_cnt=200, order=3, alpha=0.1, gamma=1, epsilon=0.01
+
 SARSA Parameters : eps_cnt=200, order=3, alpha=0.05, gamma=1, epsilon=0.01
 
 Note that if you want order = 3, you set order = 2 in code...
