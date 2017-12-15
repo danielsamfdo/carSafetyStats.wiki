@@ -1,0 +1,25 @@
+Exp 1:
+
+eps_cnt=200, order=2, alpha=0.05, gamma=1, epsilon=0.01
+
+Inside Fourier.py and normalize:
+
+```
+if(pos>125):
+  pos = 125
+ped_pos = (ped_pos + 1)/76.0
+pos = (pos)/(125.0)
+vel = (vel)/70
+```
+
+Inside Car Breaker Env and in next step function:
+```
+  elif(action == 2 and self.state_tuple.ped_x > 0):
+      self.reward = 100
+      # self.state_tuple = self.state_tuple._replace(ped_x = -1)
+      # self.state_tuple = self.state_tuple._replace(ped_y = -1)
+```
+
+
+Get Graph, Get one video - eps 1, eps 200
+Put it in a folder.
