@@ -37,6 +37,12 @@ SARSA Parameters : eps_cnt=200, order=3, alpha=0.05, gamma=1, epsilon=0.01
 
 Note that if you want order = 3, you set order = 2 in code...
 
+In Class sampler
+
+```
+def random_sample(self):
+  self.ped_x = 75
+```
 
 Inside Fourier.py and normalize:
 
@@ -54,6 +60,10 @@ Inside Car Breaker Env and in next step function:
       self.reward = 100
       self.state_tuple = self.state_tuple._replace(ped_x = -1)
       self.state_tuple = self.state_tuple._replace(ped_y = -1)
+
+if(self.time == 200):
+      self.terminated = True
+
 ```
 
 
