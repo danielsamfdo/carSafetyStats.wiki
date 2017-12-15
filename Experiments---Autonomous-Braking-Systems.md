@@ -1,5 +1,7 @@
 Exp 2:
 
+Trials : 10
+
 QL Parameters : eps_cnt=200, order=3, alpha=0.1, gamma=1, epsilon=0.01
 
 SARSA Parameters : eps_cnt=200, order=3, alpha=0.05, gamma=1, epsilon=0.01
